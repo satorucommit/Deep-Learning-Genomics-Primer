@@ -32,12 +32,6 @@ Dive into practical implementation with our interactive Jupyter notebook featuri
 - Advanced visualization techniques for biological insights
 - Complete workflow from data preprocessing to model interpretation
 
-## 📞 Contact & Support
-
-For questions, feedback, or collaboration opportunities:
-- Abubakar Abid: <a12d@stanford.edu>
-- James Zou: <jamesz@stanford.edu>
-
 ## 📚 Citation
 
 If you use this tutorial in your research, please cite the original work:
